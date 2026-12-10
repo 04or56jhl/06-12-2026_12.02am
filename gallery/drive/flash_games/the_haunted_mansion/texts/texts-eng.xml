@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<texts>
+	
+	<!--  GENERAL  -->
+	<!--  =======  -->
+	<term key="ContextMenuItems">Scooby Doo: The Hounted Mansion</term>	<!--  Ítem de menú contextual customizado (para que no haya menú customizado, borrar esta línea)  -->
+	
+	<!--  HUD  -->
+	<!--  ===  -->
+	
+	<!--  MAIN MENU  -->
+	<!--  =========  -->
+	<term key="PlayBtn"><![CDATA[<TEXTFORMAT LEADING="0"><P ALIGN="CENTER"><FONT FACE="Olduvai Small Caps" SIZE="28" COLOR="#C7F978" LETTERSPACING="-0.7" KERNING="1"><B>Play</B></FONT></P></TEXTFORMAT>]]></term>
+	
+	<!--  INSTRUCTIONS  -->
+	<!--  ============  -->
+	<term key="InstructionsTitle"><![CDATA[<TEXTFORMAT LEADING="-2"><P ALIGN="CENTER"><FONT FACE="Vantasyhouse" SIZE="37" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="1">INSTRUCTIONS</FONT></P></TEXTFORMAT>]]></term>
+	<term key="InstructionsText"><![CDATA[<TEXTFORMAT LEADING="-6"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#60381D" LETTERSPACING="0" KERNING="1">Catch all the ghosts in the mansion with your spectre device. To do that, shoot them until they're completely covered and then kick them to finish them.</FONT></P></TEXTFORMAT>]]></term>
+	<term key="ContinueBtn"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="Olduvai Small Caps" SIZE="15" COLOR="#C7F978" LETTERSPACING="-0.5" KERNING="0">CONTINUE</FONT></P></TEXTFORMAT>]]></term>
+	
+	<term key="JumpLabel"><![CDATA[<TEXTFORMAT LEADING="-6"><P ALIGN="LEFT"><FONT FACE="FinkRoman" SIZE="18" COLOR="#60381D" LETTERSPACING="0" KERNING="1">JUMP</FONT></P></TEXTFORMAT>]]></term>
+	<term key="MoveLabel"><![CDATA[<TEXTFORMAT LEADING="-6"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="18" COLOR="#60381D" LETTERSPACING="0" KERNING="1">MOVE</FONT></P></TEXTFORMAT>]]></term>
+	<term key="ShootLabel"><![CDATA[<TEXTFORMAT LEADING="-6"><P ALIGN="RIGHT"><FONT FACE="FinkRoman" SIZE="18" COLOR="#60381D" LETTERSPACING="0" KERNING="1">SHOOT</FONT></P></TEXTFORMAT>]]></term>
+	
+	<!--  RESULTS  -->
+	<!--  =======  -->
+	<term key="PlayAgainBtn"><![CDATA[<TEXTFORMAT LEADING="-10"><P ALIGN="CENTER"><FONT FACE="Olduvai Small Caps" SIZE="18" COLOR="#C7F978" LETTERSPACING="-0.4" KERNING="1"><B>PLAY</B></FONT></P></TEXTFORMAT><TEXTFORMAT LEADING="-10"><P ALIGN="CENTER"><FONT FACE="Olduvai Small Caps" SIZE="18" COLOR="#C7F978" LETTERSPACING="-0.4" KERNING="1"><B>again</B></FONT></P></TEXTFORMAT>]]></term>
+	<term key="MainMenuBtn"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="Olduvai Small Caps" SIZE="15" COLOR="#C7F978" LETTERSPACING="0" KERNING="0">MENU</FONT></P></TEXTFORMAT>]]></term>
+	
+	<!--  PRELOADER  -->
+	<!--  ========  -->	
+	<term key="LoadingTxt"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="29" COLOR="#DEC4E1" LETTERSPACING="0" KERNING="0">Loading...</FONT></P></TEXTFORMAT>]]></term>
+	
+	<!--  GAME LOST  -->
+	<!--  =========  -->
+	<term key="GameLostText"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="23" COLOR="#60381D" LETTERSPACING="0" KERNING="1"> Oh, no! The ghosts will still have control of the mansion.</FONT></P></TEXTFORMAT>]]></term>
+	<term key="GameLostClasificacionLabel"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#60381D" LETTERSPACING="0.1" KERNING="1">Score:</FONT></P></TEXTFORMAT>]]></term>
+	<term key="GameLostScoreLabel"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#60381D" LETTERSPACING="0.1" KERNING="1">Total Score:</FONT></P></TEXTFORMAT>]]></term>
+	
+	<!--  LEVEL WON  -->
+	<!--  ========  -->
+	<term key="LevelWonTitle"><![CDATA[<TEXTFORMAT LEADING="-2"><P ALIGN="CENTER"><FONT FACE="Vantasyhouse" SIZE="37" COLOR="#FFFFFF" LETTERSPACING="0" KERNING="1">RESULTS</FONT></P></TEXTFORMAT>]]></term>
+	<term key="LevelWonText"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="23" COLOR="#60381D" LETTERSPACING="0" KERNING="1">Well done! You completed the level… But be careful, there are still more ghosts to catch!</FONT></P></TEXTFORMAT>]]></term>
+	<term key="LevelWonClasificacionLabel"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#60381D" LETTERSPACING="0.1" KERNING="1">Score:</FONT></P></TEXTFORMAT>]]></term>
+	<term key="LevelWonScoreLabel"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#60381D" LETTERSPACING="0.1" KERNING="1">Total Score:</FONT></P></TEXTFORMAT>]]></term>
+	
+	
+	<term key="Clasification1"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#FFFFFF" LETTERSPACING="0.1" KERNING="1">D</FONT></P></TEXTFORMAT>]]></term>
+	<term key="Clasification2"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#FFFFFF" LETTERSPACING="0.1" KERNING="1">C</FONT></P></TEXTFORMAT>]]></term>
+	<term key="Clasification3"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#FFFFFF" LETTERSPACING="0.1" KERNING="1">B</FONT></P></TEXTFORMAT>]]></term>
+	<term key="Clasification4"><![CDATA[<TEXTFORMAT LEADING="-8"><P ALIGN="CENTER"><FONT FACE="FinkRoman" SIZE="20" COLOR="#FFFFFF" LETTERSPACING="0.1" KERNING="1">A</FONT></P></TEXTFORMAT>]]></term>
+	
+	<!--  Indicators  -->
+	<!--  ========  -->
+		
+	<term key="LevelIndicatorText"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="Vantasyhouse" SIZE="127" COLOR="#EEEEEE" LETTERSPACING="15" KERNING="0"><B>LEVEL (x)</B></FONT></P></TEXTFORMAT>]]></term>
+	<term key="RoundIndicatorText"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="Vantasyhouse" SIZE="127" COLOR="#EEEEEE" LETTERSPACING="15" KERNING="0"><B>ROUND (x)</B></FONT></P></TEXTFORMAT>]]></term>	
+		
+	<!--  PowerUps  -->
+	<!--  ========  -->
+	<term key="FreezeText"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="FinkHeavy" SIZE="72" COLOR="#FFFFCC" LETTERSPACING="0" KERNING="0"><B>FREEZE</B></FONT></P></TEXTFORMAT>]]></term>	
+	<term key="SnackText"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="FinkHeavy" SIZE="72" COLOR="#FFFFCC" LETTERSPACING="0" KERNING="0"><B>TURBO</B></FONT></P></TEXTFORMAT>]]></term>	
+	<term key="GreenText"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="FinkHeavy" SIZE="72" COLOR="#FFFFCC" LETTERSPACING="0" KERNING="0"><B>SUPER SHOT</B></FONT></P></TEXTFORMAT>]]></term>	
+	<term key="LifeText"><![CDATA[<TEXTFORMAT LEADING="2"><P ALIGN="CENTER"><FONT FACE="FinkHeavy" SIZE="72" COLOR="#FFFFCC" LETTERSPACING="0" KERNING="0"><B>1 LIFE</B></FONT></P></TEXTFORMAT>]]></term>	
+	
+</texts>

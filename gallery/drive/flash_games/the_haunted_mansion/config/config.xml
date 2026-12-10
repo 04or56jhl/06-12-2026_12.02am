@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+	<!--  CONFIGURATION VARIABLES  -->
+	<!--  =======================  -->
+	<term key="DefaultLang">eng</term>	<!--  Idioma por defecto (si no se pasa por flashVar): eng, esp, por  -->
+	<term key="LangLabel">[LANG]</term>	<!--  Etiqueta que se reemplaza por el cdigo de idioma en las rutas de texto y sonido  -->
+	<term key="TextsPath">texts/texts-[LANG].xml</term>	<!--  Ruta al archivo con textos din�micos (se puede usar "LangLabel" para armarlo)  -->
+	<term key="SndWeghtPct">10</term>	<!--  Porcentyaje del peso del archivo de sonidos respecto al peso total de la app (temporal, para el preloader)  -->
+	<term key="LevelsWeghtPct">40</term>	<!--  Porcentyaje del peso del archivo de niveles respecto al peso total de la app (temporal, para el preloader)  -->
+	<term key="SoundsPath">sounds.swf</term>	<!--  Ruta al archivo con sonidos (se puede usar "LangLabel" para armarlo)  -->
+	<term key="LevelsPath">levels/Levels.swf</term>	<!--  Ruta al archivo con sonidos (se puede usar "LangLabel" para armarlo)  -->
+	<term key="Width">600</term>	<!--  Ancho de la aplicaci�n (necesario cuando se trabaja dentro de un contenedor)  -->
+	<term key="Height">400</term>	<!--  Alto de la aplicaci�n (necesario cuando se trabaja dentro de un contenedor)  -->
+	<term key="DebugMode">false</term>			<!--  Modo Debug? ("true o "false")  -->
+	<term key="StateDebug">false</term>			<!--  Modo Debug? ("true o "false")  -->
+	<term key="UseFlashInspector">false</term>	<!--  Usar FlashInspector para Debug? ("true o "false")  -->
+	<term key="PauseOnFocusLost">false</term>	<!--  Pausar la App cuando el cursor sale del stage? ("true o "false")  -->
+	
+	<!--  FLOW  -->
+	<!--  ====  -->
+	<term key="TransitionAfterPreloader">true</term>	<!--  Pasaje de preloader a main menu con transici�n? ("true o "false")  -->
+	
+	<!--  HUD  -->
+	<!--  ===  -->
+	<term key="HUDNumDigitsScore">6</term>	<!--  Cant. de d�gitos en el puntaje  -->
+	<term key="HUDNumDigitsTime">2</term>	<!--  Cant. de d�gitos en el tiempo  -->
+	
+	<!--  GAME (EJEMPLO) -->
+	<!--  ====  -->
+	<term key="MaxLevels">10</term>						<!--  Cantidad de niveles  -->
+	<term key="MaxLives">3</term>						<!--  Cantidad de vidas  -->
+	
+	<!--  BALL STATE VARIABLES -->
+		
+	<term key="MAX_SPEED">30</term>	
+	<term key="FreezeStateDuration">0.9</term>	
+	<term key="BallStateDuration">6</term>	
+	<term key="WallCollisions">10</term>	
+	<term key="InitialHoldTime">100</term>	
+		
+	<!--  INGAME -->
+	
+	<term key="FollowerPoints">400</term>			
+	<term key="WalkerPoints">200</term>			
+	<term key="ShooterPoints">300</term>
+	<term key="RufusPoints">50000</term>
+	
+	<term key="BallCollisionPoints">500</term>
+	<term key="BallWallCollisionPoints">20</term>
+	
+	<term key="BossShotRange">40</term>			
+	<term key="BossShotSpeed">10</term>			
+	<term key="EnemyShotRange">19</term>			
+	<term key="EnemyShotSpeed">10</term>
+	
+	<!-- Siempre multiplos de 2 -->
+
+	<term key="Titila">4</term>
+	<term key="TitilaEnemies">4</term>
+	<term key="TitilaEnemiesTime">60</term>
+	
+	<!-- POWER UPS -->
+		
+	<term key="PointsPowerUpFood">100</term>
+	<term key="PointsPowerUpLife">500</term>
+	<term key="PointsPowerUpGreen">200</term>
+	<term key="PointsPowerUpSnack">300</term>
+	<term key="PointsPowerUpFreeze">200</term>
+	
+	<term key="MaxLivesBonus">10000</term>
+	
+	
+	<term key="PowerUpWarns">150</term>
+	<term key="PowerUpStays">200</term>
+	
+	<term key="SnackLasts">200</term>
+	
+	<term key="FreezeHits">4</term>
+		
+	<term key="GreenPower">2</term>
+	<term key="GreenShotSpeedX">25</term>
+	<term key="GreenShotSpeedY">-6</term>
+	
+	<term key="InvincibleEntrance">90</term>
+	<term key="InvincibleFromBall">60</term>
+	
+	
+	<term key="PaintingEyes">1.5</term>	
+	<!--  SCALES -->
+	
+	<term key="MainCharacterViewScale">0.65</term>			
+	<term key="CharacterShotScale">0.60</term>			
+	<term key="EnemyShotScale">0.60</term>			
+	<term key="BossShotScale">0.60</term>	
+	<term key="Base">0</term>	
+	
+	<term key="FoodPowerUpScale">1.2</term>			
+	<term key="LifeUpPowerUpScale">1.2</term>			
+	<term key="FreezePowerUpScale">1.2</term>			
+	<term key="SnackPowerUpScale">1.2</term>			
+	<term key="GreenPowerUpScale">1.2</term>			
+		
+	<term key="CommonViewScale">0.70</term>			
+	<term key="ShooterViewScale">0.70</term>			
+	<term key="FollowerViewScale">0.70</term>
+	<term key="RufusViewScale">0.6</term>
+	
+	<term key="EnemyWidth">45</term>
+	<term key="EnemyHeight">68</term>
+	
+	<!--  IA MARKS PICK PROBABILITIES -->
+	
+	<term key="WalkerSpecialProb">0</term>			
+	<term key="WalkerJumpProb">0.7</term>			
+	<term key="WalkerChangeDirectionProb">0.6</term>
+	
+	<term key="ShooterSpecialProb">0.5</term>			
+	<term key="ShooterJumpProb">0.7</term>			
+	<term key="ShooterChangeDirectionProb">0.5</term>			
+	
+	<!--  MOVEMENT VARIABLES -->
+		
+	<term key="GeneralAceleration">5</term>			
+	<term key="LandingSpeedX">2</term>
+	
+	<term key="MainCharacterWalkSpeed">7</term>
+	<term key="MainCharacterRunSpeed">12</term>
+	<term key="MainCharacterPushSpeed">5</term>
+	
+	<term key="MainCharacterWalkShootSpeed">5</term>
+	<term key="MainCharacterRunShootSpeed">8</term>
+	<term key="MainCharacterPushRunSpeed">9</term>
+	
+	<term key="FollowerSpeed">4</term>		
+	<term key="FollowerDetectionRange">180</term>			
+	<term key="FollowerFollows">6</term>
+	<term key="FollowerChangeDirection">14</term>
+	
+	<term key="ShooterSpeed">4</term>
+	<term key="WalkerSpeed">4</term>			
+	
+	<term key="OnAirSpeedX">8</term>
+	<term key="OnAirSpeedY">-22</term>
+	
+	<term key="BulletFixX">10</term>
+	<term key="BulletFixY">-6</term>
+	
+	<term key="BulletFixXRunning">17</term>
+	<term key="BulletFixYRunning">0</term>
+	
+	<term key="BulletSpeedX">16</term>
+	<term key="BulletSpeedY">-6</term>
+	
+	
+	<term key="TimeLighting">50</term>
+	<term key="TimeLightingRandom">120</term>
+	<term key="TimeScooby">240</term>	
+	<term key="TimeScoobyRandom">180</term>	
+	
+	<term key="PositionsArray">P1,80,100,15,45,75;P2,550,100,105,135,165;P3,80,300,345,315,285;P4,550,300,195,225,255</term>
+	<!-- Para que ataque A,(tiempo de espera)
+		 Para que se teletransporte T,(tiempo de espera),P(numero de posicion)
+		 Para que summonee S,(tiempo de espera),(nro de ronda de spawn)
+		 -->
+	
+	<term key="NumberOfPatterns">1</term>
+	<!--<term key="Pattern1">A,60;S,60,2;T,,P3;A,20;T,80,P5;T,15,P1</term>
+	<term key="Pattern2">A,60;T,20,P4;T,30,P2;S,60,1;A,20</term> -->
+	
+	<term key="Pattern1">A,60;T,30,P2;S,30,4;T,30,P3;A,55;S,30,4;T,30,P4;A,55;S,30,3;T,30,P1</term>
+	
+	
+	<term key="EnemiesFinalStageDuration">120</term>
+	<term key="RufusLives">8</term>
+	
+	<!--  VOLUMES  -->
+	<!--  =======  -->
+	<term key="MasterVolume">1</term>
+	
+	<term key="VolumeMusicMainScreen">.4</term>
+	<term key="VolumeMusicInGame">.4</term>
+	<term key="VolumeMusicGameLost">.4</term>
+	<term key="VolumeMusicGameWon">.4</term>
+	<term key="VolumeMusicFinalBoss">.6</term>
+	
+	<term key="VolumeRollOver">.7</term>	
+	<term key="VolumeSoundPlayButton">.6</term>	
+	<term key="VolumeSoundLevelOver">.6</term>
+	<term key="VolumeSoundDeathBall">.4</term>
+	<term key="VolumeSoundCharacterDeath">.8</term>
+	
+	<term key="VolumeSoundExitDoorClose">1</term>
+	<term key="VolumeSoundExitDoorOpen">1</term>
+	<term key="VolumeSoundExitDoorOver">1</term>
+	<term key="VolumeSoundCharacterShotHit">0.2</term>
+	
+	<term key="VolumeSoundCharacterJump">1.1</term>
+	<term key="VolumeSoundBallKick">0.3</term>
+	
+	<term key="VolumeSoundCharacterStep1">0.6</term>
+	<term key="VolumeSoundCharacterStep2">0.6</term>
+	
+	<term key="VolumeSoundCharacterShot1">0.8</term>
+	<term key="VolumeSoundCharacterShot2">0.8</term>
+	<term key="VolumeSoundCharacterShot3">0.8</term>
+	
+	<term key="VolumeSoundPowerUpPick1">0.6</term>
+	<term key="VolumeSoundPowerUpPick2">0.6</term>
+	
+	<term key="VolumeSoundEnemyDeath">0.8</term>
+	<term key="VolumeSoundBossDeath">0.8</term>
+	<term key="VolumeSoundBallBounce">1</term>
+	<term key="VolumeSoundEnemySpawn">0.9</term>		
+	<term key="VolumeSoundEnemyUnSpawn">2.5</term>		
+	<term key="VolumeSoundBossTeleport">2.5</term>
+	
+	<term key="VolumeSoundBossHit">0.8</term>
+	<term key="VolumeSoundBossLaughs">3.5</term>
+	<term key="VolumeSoundThunder1">3</term>
+	<term key="VolumeSoundThunder2">3</term>
+	<term key="VolumeSoundThunder3">3</term>
+	
+	<term key="VolumeSoundRoundIndicator">0.7</term>
+	<term key="VolumeSoundLevelIndicator">0.5</term>
+	
+	<!-- CLASIFICATIONS -->
+	
+	<term key="Class1">6000</term>
+	<term key="Class2">12000</term>
+	<term key="Class3">25000</term>
+	
+	<term key="NivelInicial">1</term>
+	<term key="FINALROUNDS">2</term>
+	<term key="LightingCycles">3</term>
+	
+</config>
