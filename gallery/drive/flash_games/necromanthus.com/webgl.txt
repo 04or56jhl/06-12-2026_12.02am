@@ -1,0 +1,9 @@
+webgltxt=<p align="center"><font color="#A0D0FF" size="18"><b>SAMPLES</b></font></p><br>
+<b>WebGL Benchmark: <font color="#A0A0FF" size="12"><a href="Test/html5/testA_disco.html" target="_blank">Test/html5/testA_disco.html</a></font></b><br>
+<b>SMC in WebGL: <font color="#A0A0FF" size="12"><a href="Test/html5/SMC.html" target="_blank">Test/html5/SMC.html</a></font></b><br>
+<b>KoolMoves: <font color="#A0A0FF" size="12"><a href="Test/html5/koolmoves.html" target="_blank">Test/html5/koolmoves.html</a></font></b><br>
+<b>Normal Map: <font color="#A0A0FF" size="12"><a href="Test/html5/Claire.html" target="_blank">Test/html5/Claire.html</a></font></b><br>
+<b>Skinned Mesh: <font color="#A0A0FF" size="12"><a href="Test/html5/dog.html" target="_blank">Test/html5/dog.html</a></font></b><br>
+<b>Custom Shader: <font color="#A0A0FF" size="12"><a href="Test/html5/Lara_shader.html" target="_blank">Test/html5/Lara_shader.html</a></font></b><br>
+<b>Spherical Map: <font color="#A0A0FF" size="12"><a href="Test/html5/park.html" target="_blank">Test/html5/park.html</a></font></b><br>
+<b>SMC with Unity3D: <font color="#A0A0FF" size="12"><a href="Test/unity/index.html" target="_blank">Test/unity/index.html</a></font></b><br>

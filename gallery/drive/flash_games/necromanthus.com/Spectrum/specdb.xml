@@ -1,0 +1,51 @@
+<site name="necromanthus.com" author="Remus M">
+<game nr="1" nume="Batman" file="Batman.zip" />
+<game nr="2" nume="Chronos" file="Chronos.zip" />
+<game nr="3" nume="Color Lines" file="ColorLin.zip" />
+<game nr="4" nume="Commando" file="Commando.zip" />
+<game nr="5" nume="DOOM" file="Doom.zip" />
+<game nr="6" nume="Double Dragon" file="Ddragon.zip" />
+<game nr="7" nume="Green Beret" file="GreenBeret.zip" />
+<game nr="8" nume="Gryzor" file="Gryzor.zip" />
+<game nr="9" nume="Indiana Jones 2" file="Indy2.zip" />
+<game nr="10" nume="Indiana Jones 3" file="Indy3.zip" />
+<game nr="11" nume="Indiana Jones 4" file="Indy4.zip" />
+<game nr="12" nume="Joe Blade" file="JoeBlade.zip" />
+<game nr="13" nume="Joe Blade 2" file="JoeBlade2.zip" />
+<game nr="14" nume="Joe Blade 3" file="JoeBlade3.zip" />
+<game nr="15" nume="Knight Lore" file="KnightLore.zip" />
+<game nr="16" nume="Manic Miner" file="ManicMiner.zip" />
+<game nr="17" nume="Mortal Kombat" file="MortalKombat.zip" />
+<game nr="18" nume="Nosferatu" file="Nosferatu.zip" />
+<game nr="19" nume="Predator" file="Predator.zip" />
+<game nr="20" nume="Prince of Persia" file="Prince.zip" />
+<game nr="21" nume="Rambo 3" file="Rambo3.zip" />
+<game nr="22" nume="Rastan Saga" file="RastanSaga.zip" />
+<game nr="23" nume="Rick Dangerous" file="RickDanger.zip" />
+<game nr="24" nume="Robocop" file="Robocop.zip" />
+<game nr="25" nume="Robocop 2" file="Robocop2.zip" />
+<game nr="26" nume="R-Type" file="RType.zip" />
+<game nr="27" nume="Saboteur" file="Saboteur.zip" />
+<game nr="28" nume="Saboteur 2" file="Saboteur2.zip" />
+<game nr="29" nume="Sextris" file="Sextris.zip" />
+<game nr="30" nume="Street Fighter 2" file="StreetFighter2.zip" />
+<game nr="31" nume="The Crypt" file="TheCrypt.zip" />
+<game nr="32" nume="Zynaps" file="Zynaps.zip" />
+<demo nr="1" nume="Anamnesi" file="anamnesi.zip" />
+<demo nr="2" nume="EyeAche" file="EyeAche.zip" />
+<demo nr="3" nume="Illusion" file="Illusion.zip" />
+<demo nr="4" nume="Shock 128" file="Shock128.zip" />
+<emul nr="1" nume="RealSpec v14 (Intel)" file="RealSpec-Intel.zip" />
+<emul nr="2" nume="RealSpec v14 (AMD)" file="RealSpec-AMD.zip" />
+<emul nr="3" nume="RealSpec ROMs" file="RealSpec-ROMs.zip" />
+<emul nr="4" nume="Unreal Speccy" file="UnrealSpec.zip" />
+<emul nr="5" nume="ZX 32" file="ZX32.zip" />
+<lnks nr="1" nume="YolkFolk" adrs="yolkfolk.com" />
+<lnks nr="2" nume="Dizzy's Domain" adrs="samsolutions.co.uk/dizzy" />
+<lnks nr="3" nume="Daily Keldor" adrs="keldor.cjb.net" />
+<lnks nr="4" nume="Swiat Dizzy" adrs="dizzy.pl" />
+<lnks nr="5" nume="World of Spectrum" adrs="worldofspectrum.org" />
+<tool nr="1" nume="DSK to TRD" file="DSKtoTRD.zip" />
+<tool nr="2" nume="SLT to DAT" file="SLTtoDAT.zip" />
+<tool nr="3" nume="TZX to TAP" file="TZXtoTAP.zip" />
+</site>

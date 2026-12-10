@@ -1,0 +1,1 @@
+&TotEnt=1&NumL=0&Ecran=<p align='center'><font color='#B4E8FF'><b>msg.1</b></font></p><font color='#6080A0'>-----------------------------------------------------------------------------</font><br><p align='center'><b>...END...</b></p>&gbend=1

@@ -1,0 +1,22 @@
+<site name="www.necromanthus.com">
+ <inform playfirst="off" author="Remus Marinescu">MP3 Player</inform>
+ <skin bkg1="" bkg2="" txc1="000000" txc2="002840" col1="385878" col2="CCCFD7" col3="DCDFE7" col4="C8D0E0" />
+ <melody nr="1" autor="CELEST" filnam="Daemon">Daemon</melody>
+ <melody nr="2" autor="CELEST" filnam="Sandina">Sandina</melody>
+ <melody nr="3" autor="CELEST" filnam="Angels">Angels</melody>
+ <melody nr="4" autor="CELEST" filnam="Psycho">Psycho</melody>
+ <melody nr="5" autor="CELEST" filnam="Disco(remix)">Disco (remix)</melody>
+ <melody nr="6" autor="CELEST" filnam="OnlyYou">Only You</melody>
+ <melody nr="7" autor="CELEST" filnam="Rain">Rain</melody>
+ <melody nr="8" autor="CELEST" filnam="JungleBoy">Jungle Boy</melody>
+ <melody nr="9" autor="CELEST" filnam="Kraft">Kraft</melody>
+ <melody nr="10" autor="CELEST" filnam="Steps">Steps</melody>
+ <melody nr="11" autor="CELEST" filnam="Dreams">Dreams</melody>
+ <melody nr="12" autor="CELEST" filnam="Silent">Silent</melody>
+ <melody nr="13" autor="CELEST" filnam="Techno">Techno</melody>
+ <melody nr="14" autor="CELEST" filnam="Disco">Disco</melody>
+ <melody nr="15" autor="CELEST" filnam="ItsNight">Its Night</melody>
+ <melody nr="16" autor="CELEST" filnam="Joy">Joy</melody>
+ <melody nr="17" autor="CELEST" filnam="Heaven">Heaven</melody>
+ <melody nr="18" autor="CELEST" filnam="Slowly">Slowly</melody>
+</site>

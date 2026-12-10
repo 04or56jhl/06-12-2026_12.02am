@@ -1,0 +1,39 @@
+<site name="necromanthus.com" author="Remus M">
+<model nr="1" nume="MonaSax" img="monasax" form="3DS" poly="4739" anim="NO" size="112 KB" />
+<model nr="2" nume="Hooker" img="hooker" form="3DS" poly="4521" anim="NO" size="120 KB" />
+<model nr="3" nume="StoneGirl" img="sgirl" form="3DS" poly="624" anim="NO" size="39 KB" />
+<model nr="4" nume="Imp" img="imp" form="3DS" poly="633" anim="NO" size="21 KB" />
+<model nr="5" nume="BugBear" img="bugbear" form="3DS" poly="1198" anim="NO" size="28 KB" />
+<model nr="6" nume="Alien" img="alien" form="3DS" poly="854" anim="NO" size="35 KB" />
+<model nr="7" nume="Tank" img="tank" form="3DS" poly="566" anim="NO" size="27 KB" />
+<model nr="8" nume="Car" img="car" form="3DS" poly="616" anim="NO" size="20 KB" />
+<model nr="9" nume="Car_2" img="car2" form="3DS" poly="594" anim="NO" size="21 KB" />
+<model nr="10" nume="Shotgun" img="shotgun" form="3DS" poly="393" anim="NO" size="21 KB" />
+<model nr="11" nume="Beretta" img="beretta" form="3DS" poly="336" anim="NO" size="26 KB" />
+<model nr="12" nume="MP5" img="mp5" form="3DS" poly="371" anim="NO" size="16 KB" />
+<model nr="1" nume="BMW-Z3" img="bmw-z3" form="W3D" poly="2078" anim="YES" size="129 KB" />
+<model nr="2" nume="Kayak" img="kayak" form="W3D" poly="1324" anim="YES" size="104 KB" />
+<model nr="3" nume="Car_3" img="car3" form="W3D" poly="8512" anim="YES" size="275 KB" />
+<model nr="4" nume="Suzuki" img="suzuki" form="W3D" poly="9096" anim="NO" size="293 KB" />
+<model nr="5" nume="Comanche" img="comanche" form="W3D" poly="608" anim="YES" size="65 KB" />
+<model nr="6" nume="Car_4" img="car4" form="W3D" poly="15172" anim="NO" size="447 KB" />
+<scrp nr="1" nume="MD2 Exporter" file="MD2-exp.zip" game="Quake 2" autor="Adam Barton" />
+<scrp nr="2" nume="MD2 Importer" file="MD2-imp.zip" game="Quake 2" autor="Chris Cookson" />
+<scrp nr="3" nume="MD3 Importer" file="MD3-imp.zip" game="Quake 3" autor="Chris Cookson" />
+<scrp nr="4" nume="MD5 Importer" file="MD5-imp.zip" game="DOOM 3" autor="der_ton" />
+<scrp nr="5" nume="MDC Importer" file="MDC-imp.zip" game="RtC Wolfenstein" autor="Chris Cookson" />
+<scrp nr="6" nume="MDL Importer" file="MDL_NWN-imp.zip" game="NeverWinter" autor="Wayland Reid" />
+<scrp nr="7" nume="MDS Importer" file="MDS-imp.zip" game="RtC Wolfenstein" autor="Chris Cookson" />
+<scrp nr="8" nume="MDX Importer" file="MDX_KP-imp.zip" game="Kingpin" autor="Chris Cookson" />
+<scrp nr="9" nume="MDX Importer" file="MDX-imp.zip" game="Warcraft 3" autor="Phil Laing" />
+<scrp nr="10" nume="NDO Importer" file="NDO-imp.zip" game="_nendo_" autor="Azrel Dark" />
+<scrp nr="11" nume="OBJ Importer" file="OBJ-imp.zip" game="_wavefront_" autor="Chris Cookson" />
+<scrp nr="12" nume="PLY Exporter" file="PLY-exp.zip" game="_stanford_" autor="Martin Breidt" />
+<scrp nr="13" nume="PLY Importer" file="PLY-imp.zip" game="_stanford_" autor="Vladimir Koylazov" />
+<scrp nr="14" nume="SKB Importer" file="SKB-imp.zip" game="HM-FAKK2" autor="Neil Davis" />
+<scrp nr="15" nume="SMD Exporter" file="SMD-exp.zip" game="Half-Life" autor="Chris Cookson" />
+<scrp nr="16" nume="SMD Importer" file="SMD-imp.zip" game="Half-Life" autor="Chris Cookson" />
+<scrp nr="17" nume="TAN Importer" file="TAN-imp.zip" game="HM-FAKK2" autor="Neil Davis" />
+<scrp nr="18" nume="W3D Importer" file="W3D_CC-imp.zip" game="CC Generals" autor="Seagle" />
+<scrp nr="19" nume="WOK Importer" file="WOK-imp.zip" game="NeverWinter" autor="Zaddix" />
+</site>
